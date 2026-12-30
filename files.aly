@@ -13,6 +13,6 @@
     Button,
     id = "staksk",
     text = "Close",
-    onClick = "startClick"
+    onClick = "closeClick"
   }
 }
