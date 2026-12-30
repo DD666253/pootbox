@@ -1,0 +1,31 @@
+{
+  LinearLayoutCompat,
+  orientation = "vertical",
+  layout_width = "fill",
+  layout_height = "fill",
+  gravity = "center",
+  {
+    Button,
+    id = "catbut",
+    text = "AllApps",
+    onClick = "catbutClick"
+  },
+  {
+    Button,
+    id = "two",
+    text = "Aterm",
+    onClick = "twoClick"
+  },
+  {
+    Button,
+    id = "oo",
+    text = "AllFiles",
+    onClick = "ooClick"
+  },
+  {
+    Button,
+    id = "btnBack",
+    text = "Send Poweroff",
+    onClick = "poweroffClick"
+  }
+}

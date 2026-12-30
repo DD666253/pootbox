@@ -1,0 +1,19 @@
+{
+  LinearLayoutCompat,
+  orientation = "vertical",
+  layout_width = "fill",
+  layout_height = "fill",
+  gravity = "center",
+  {
+    Button,
+    id = "startBtn",
+    text = "Start Nas",
+    onClick = "startClick"
+  },
+  {
+    Button,
+    id = "fn",
+    text = "About",
+    onClick = "aboutClick"
+  }
+}

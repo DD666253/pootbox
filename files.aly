@@ -1,0 +1,18 @@
+{
+  LinearLayoutCompat,
+  orientation = "vertical",
+  layout_width = "fill",
+  layout_height = "fill",
+  gravity = "center",
+  {
+    Button,
+    id = "minime",
+    text = "usr",
+  },
+  {
+    Button,
+    id = "staksk",
+    text = "Close",
+    onClick = "startClick"
+  }
+}
